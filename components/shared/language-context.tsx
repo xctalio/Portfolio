@@ -37,11 +37,13 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
     setLocale(locale === "id" ? "en" : "id");
   };
 
+  const safeLocale: Locale = locale === "en" ? "en" : "id";
+
   const value: LanguageContextType = {
-    locale,
+    locale: safeLocale,
     setLocale,
     toggleLocale,
-    t: translations[locale],
+    t: translations[safeLocale] ?? translations.id,
   };
 
   return (

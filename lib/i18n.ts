@@ -8,6 +8,7 @@ export interface Translations {
     experience: string;
     testimonials: string;
     contact: string;
+    resume: string;
   };
   hero: {
     greeting: string;
@@ -16,14 +17,21 @@ export interface Translations {
     ctaProjects: string;
     ctaContact: string;
     availableBadge: string;
+    localTime: string;
+    previewTitle: string;
   };
   about: {
     sectionTitle: string;
     title: string;
-    p1: string;
-    p2: string;
-    p3: string;
+    subtitle: string;
+    bioLead: string;
+    bioBody: string;
     downloadResume: string;
+    currentFocusLabel: string;
+    currentFocusText: string;
+    locationLabel: string;
+    stackPhilosophyLabel: string;
+    stackPhilosophyText: string;
     yearsExp: string;
     projectsDone: string;
     satisfiedClients: string;
@@ -32,10 +40,10 @@ export interface Translations {
     sectionTitle: string;
     title: string;
     subtitle: string;
-    frontend: string;
-    backend: string;
-    tools: string;
-    other: string;
+    dailyDrivers: string;
+    frameworks: string;
+    backendAndCloud: string;
+    tooling: string;
   };
   projects: {
     sectionTitle: string;
@@ -44,6 +52,9 @@ export interface Translations {
     all: string;
     viewLive: string;
     viewCode: string;
+    featuresLabel: string;
+    featuredTag: string;
+    otherWorks: string;
   };
   experience: {
     sectionTitle: string;
@@ -60,6 +71,9 @@ export interface Translations {
     sectionTitle: string;
     title: string;
     subtitle: string;
+    directReachTitle: string;
+    directReachSubtitle: string;
+    responseTime: string;
     nameLabel: string;
     namePlaceholder: string;
     emailLabel: string;
@@ -83,158 +97,185 @@ export const translations: Record<Locale, Translations> = {
   id: {
     nav: {
       about: "Tentang",
-      skills: "Keahlian",
-      projects: "Proyek",
+      skills: "Stack",
+      projects: "Karya",
       experience: "Pengalaman",
-      testimonials: "Testimoni",
+      testimonials: "Ulasan",
       contact: "Kontak",
+      resume: "Resume",
     },
     hero: {
       greeting: "Halo, saya",
-      role: "Freelance Developer & Kreator Digital",
-      tagline: "Membangun produk digital modern yang cepat, elegan, dan berorientasi pada hasil nyata untuk bisnis Anda.",
-      ctaProjects: "Lihat Proyek",
-      ctaContact: "Hubungi Saya",
-      availableBadge: "Tersedia untuk proyek baru",
+      role: "Software Engineer & Frontend Specialist",
+      tagline: "Membangun web app modern dengan arsitektur bersih, performa loading instan, dan micro-interaction yang presisi.",
+      ctaProjects: "Eksplorasi Karya",
+      ctaContact: "Mulai Diskusi",
+      availableBadge: "Tersedia untuk proyek freelance & kontrak",
+      localTime: "Waktu Lokal",
+      previewTitle: "Craft Interface Preview",
     },
     about: {
       sectionTitle: "TENTANG SAYA",
-      title: "Solusi digital presisi dengan sentuhan estetika minimalis.",
-      p1: "Saya adalah seorang profesional lepas yang fokus membantu klien mewujudkan ide menjadi produk web berkualitas tinggi, responsif, dan mudah digunakan.",
-      p2: "Dengan pengalaman di berbagai skala proyek, saya mengutamakan performa, arsitektur kode yang bersih, serta pengalaman pengguna (UX) yang mulus layaknya standar produk kelas dunia.",
-      p3: "Selalu berkolaborasi secara transparan, adaptif terhadap kebutuhan bisnis, dan siap menjadi partner teknologi terpercaya Anda.",
-      downloadResume: "Unduh CV",
+      title: "Menjembatani desain antarmuka dan rekayasa perangkat lunak.",
+      subtitle: "Fokus pada pembuatan web app yang cepat, tahan lama, dan menyenangkan digunakan.",
+      bioLead: "Saya adalah software engineer yang terbiasa membangun produk digital dari nol hingga tahap production yang stabil.",
+      bioBody: "Bagi saya, kualitas web bukan hanya soal tampilan visual yang rapi, tetapi juga latensi yang rendah, aksesibilitas keyboard yang mulus, struktur state yang terprediksi, dan pengalaman developer yang mudah dirawat.",
+      downloadResume: "Unduh Resume (PDF)",
+      currentFocusLabel: "Eksplorasi Saat Ini",
+      currentFocusText: "Next.js 16 Server Actions, Turbopack, Tailwind v4, & Animasi berbasis Gesture",
+      locationLabel: "Basis Kerja",
+      stackPhilosophyLabel: "Filosofi Kode",
+      stackPhilosophyText: "Minimal dependencies, strict TypeScript, dan performa web vitals 100/100.",
       yearsExp: "Tahun Pengalaman",
       projectsDone: "Proyek Selesai",
-      satisfiedClients: "Klien Puas",
+      satisfiedClients: "Klien & Partner Puas",
     },
     skills: {
-      sectionTitle: "KEAHLIAN & TEKNOLOGI",
-      title: "Peralatan andalan untuk menghadirkan kualitas terbaik.",
-      subtitle: "Dipilih dengan cermat untuk memastikan kecepatan, skalabilitas, dan kemudahan pemeliharaan.",
-      frontend: "Frontend",
-      backend: "Backend & Basis Data",
-      tools: "Alat & Workflow",
-      other: "Lainnya",
+      sectionTitle: "TECH STACK",
+      title: "Peralatan andalan untuk production.",
+      subtitle: "Dipilih berdasarkan keandalan, performa eksekusi, dan ekosistem pendukung.",
+      dailyDrivers: "Alat Harian",
+      frameworks: "Frontend & UI",
+      backendAndCloud: "Backend & Data",
+      tooling: "Tooling & Infra",
     },
     projects: {
       sectionTitle: "PROYEK TERPILIH",
-      title: "Karya yang memadukan desain dan teknologi.",
-      subtitle: "Beberapa hasil kerja terbaru untuk klien dan proyek inovasi mandiri.",
+      title: "Karya nyata dengan problem solving yang jelas.",
+      subtitle: "Aplikasi web fungsional yang dibangun dengan standar performa dan kode modern.",
       all: "Semua",
-      viewLive: "Lihat Website",
-      viewCode: "Kode Sumber",
+      viewLive: "Kunjungi Web",
+      viewCode: "Lihat Kode",
+      featuresLabel: "Highlight Teknis",
+      featuredTag: "Proyek Unggulan",
+      otherWorks: "Eksplorasi & Proyek Lainnya",
     },
     experience: {
       sectionTitle: "PERJALANAN KARIER",
-      title: "Jejak langkah profesional.",
-      subtitle: "Pengalaman kerja, kolaborasi freelance, dan milestone yang telah dicapai.",
+      title: "Riwayat peran dan kontribusi teknis.",
+      subtitle: "Pengalaman bekerja secara tim maupun mandiri untuk produk skala nyata.",
       present: "Sekarang",
     },
     testimonials: {
-      sectionTitle: "TESTIMONI",
-      title: "Apa kata mereka yang telah berkolaborasi.",
-      subtitle: "Kepuasan klien dan partner adalah tolak ukur keberhasilan setiap proyek.",
+      sectionTitle: "ULASAN REKAN & KLIEN",
+      title: "Feedback dari kolaborator langsung.",
+      subtitle: "Kepercayaan dibangun melalui komunikasi transparan dan hasil kerja yang solid.",
     },
     contact: {
       sectionTitle: "HUBUNGI SAYA",
-      title: "Mari diskusikan ide atau proyek impian Anda.",
-      subtitle: "Kirimkan pesan dan saya akan merespons dalam waktu 1x24 jam.",
-      nameLabel: "Nama Lengkap",
+      title: "Punya rencana proyek atau butuh bantuan engineer?",
+      subtitle: "Mari berdiskusi tentang scope, arsitektur, atau timeline pekerjaan Anda.",
+      directReachTitle: "Kanal Langsung",
+      directReachSubtitle: "Respon cepat dalam waktu kurang dari 24 jam kerja.",
+      responseTime: "Rata-rata respon < 24 jam",
+      nameLabel: "Nama Anda",
       namePlaceholder: "Masukkan nama Anda",
       emailLabel: "Alamat Email",
       emailPlaceholder: "nama@perusahaan.com",
       subjectLabel: "Subjek",
-      subjectPlaceholder: "Topik diskusi atau proyek",
-      messageLabel: "Pesan",
-      messagePlaceholder: "Ceritakan sedikit tentang proyek atau kebutuhan Anda...",
-      submitButton: "Kirim Pesan",
-      submitting: "Mengirim...",
-      successMessage: "Terima kasih! Pesan Anda telah terkirim.",
-      errorMessage: "Gagal mengirim pesan. Silakan coba lagi atau email langsung.",
+      subjectPlaceholder: "Misal: Kolaborasi pembuatan web app / kontrak freelance",
+      messageLabel: "Pesan atau Detail Proyek",
+      messagePlaceholder: "Jelaskan ringkas tentang proyek, teknologi yang diinginkan, atau timeline...",
+      submitButton: "Kirimkan Pesan",
+      submitting: "Sedang Mengirim...",
+      successMessage: "Pesan berhasil dikirim! Saya akan menghubungi Anda secepatnya.",
+      errorMessage: "Gagal mengirimkan pesan. Silakan gunakan link email langsung.",
     },
     footer: {
-      rights: "Hak cipta dilindungi undang-undang.",
-      builtWith: "Dibuat dengan Next.js, Tailwind CSS, & Framer Motion.",
+      rights: "Seluruh hak cipta dilindungi.",
+      builtWith: "Dirancang & dibangun dengan Next.js, TypeScript, Tailwind CSS, & Framer Motion.",
     },
   },
   en: {
     nav: {
       about: "About",
-      skills: "Skills",
-      projects: "Projects",
+      skills: "Stack",
+      projects: "Works",
       experience: "Experience",
-      testimonials: "Testimonials",
+      testimonials: "Reviews",
       contact: "Contact",
+      resume: "Resume",
     },
     hero: {
-      greeting: "Hello, I am",
-      role: "Freelance Developer & Digital Creator",
-      tagline: "Crafting modern, lightning-fast, and refined digital solutions tailored to elevate your business.",
-      ctaProjects: "View Projects",
+      greeting: "Hey, I'm",
+      role: "Software Engineer & Frontend Specialist",
+      tagline: "Crafting modern web apps with clean architecture, near-instant load times, and deliberate micro-interactions.",
+      ctaProjects: "Explore Works",
       ctaContact: "Get in Touch",
-      availableBadge: "Available for new projects",
+      availableBadge: "Available for freelance & contract work",
+      localTime: "Local Time",
+      previewTitle: "Craft Interface Preview",
     },
     about: {
       sectionTitle: "ABOUT ME",
-      title: "Precision engineering with minimalist aesthetics.",
-      p1: "I am a freelance professional dedicated to transforming concepts into high-performing, intuitive web products that users love.",
-      p2: "With diverse project experience, I prioritize speed, clean code architecture, and a seamless user experience comparable to top-tier products.",
-      p3: "I value transparent communication, agile problem-solving, and building enduring tech partnerships with ambitious clients.",
-      downloadResume: "Download CV",
-      yearsExp: "Years Experience",
-      projectsDone: "Projects Delivered",
-      satisfiedClients: "Happy Clients",
+      title: "Bridging interface aesthetics and solid engineering.",
+      subtitle: "Focused on building web apps that are resilient, lightning-fast, and enjoyable to use.",
+      bioLead: "I am a software engineer experienced in taking digital products from rough whiteboard sketches to rock-solid production environments.",
+      bioBody: "To me, great web engineering isn't just about sharp visual layouts. It is about minimal network overhead, smooth keyboard accessibility, predictable state lifecycles, and maintainable developer ergonomics.",
+      downloadResume: "Download Resume (PDF)",
+      currentFocusLabel: "Currently Exploring",
+      currentFocusText: "Next.js 16 Server Actions, Turbopack, Tailwind v4, & Gesture-driven UI",
+      locationLabel: "Location",
+      stackPhilosophyLabel: "Core Principle",
+      stackPhilosophyText: "Minimal runtime bloat, strict TypeScript, and 100/100 Core Web Vitals.",
+      yearsExp: "Years of Experience",
+      projectsDone: "Shipped Projects",
+      satisfiedClients: "Happy Clients & Teams",
     },
     skills: {
-      sectionTitle: "SKILLS & TECH STACK",
-      title: "Curated tools for exceptional outcomes.",
-      subtitle: "Hand-picked for reliability, performance, and long-term scalability.",
-      frontend: "Frontend",
-      backend: "Backend & Databases",
-      tools: "Tools & Workflow",
-      other: "Others",
+      sectionTitle: "TECH STACK",
+      title: "Tools of the trade for production.",
+      subtitle: "Curated based on reliability, execution speed, and robust ecosystems.",
+      dailyDrivers: "Daily Drivers",
+      frameworks: "Frontend & UI",
+      backendAndCloud: "Backend & Data",
+      tooling: "Tooling & Infra",
     },
     projects: {
-      sectionTitle: "FEATURED WORK",
-      title: "Where design meets robust execution.",
-      subtitle: "A showcase of selected client deliverables and independent innovations.",
+      sectionTitle: "SELECTED WORKS",
+      title: "Real products with measurable engineering impact.",
+      subtitle: "Functional web applications built with modern architectural standards.",
       all: "All",
       viewLive: "Live Demo",
       viewCode: "Source Code",
+      featuresLabel: "Technical Highlights",
+      featuredTag: "Featured Case Study",
+      otherWorks: "Other Noteworthy Works",
     },
     experience: {
       sectionTitle: "CAREER TIMELINE",
-      title: "Professional milestones.",
-      subtitle: "Key roles, client collaborations, and the story of continuous craft evolution.",
+      title: "Roles and technical milestones.",
+      subtitle: "Collaborating with teams and independent clients to deliver production systems.",
       present: "Present",
     },
     testimonials: {
       sectionTitle: "TESTIMONIALS",
-      title: "What clients and collaborators say.",
-      subtitle: "Trust and real-world results are the ultimate benchmark.",
+      title: "Feedback from partners and teammates.",
+      subtitle: "Trust is earned through transparent communication and dependable delivery.",
     },
     contact: {
       sectionTitle: "GET IN TOUCH",
-      title: "Let's bring your next project to life.",
-      subtitle: "Send a message and I'll get back to you within 24 hours.",
+      title: "Have a project idea or need engineering help?",
+      subtitle: "Let's discuss your scope, tech stack requirements, or production timeline.",
+      directReachTitle: "Direct Channels",
+      directReachSubtitle: "Fast response within 24 working hours.",
+      responseTime: "Typical response < 24 hrs",
       nameLabel: "Your Name",
-      namePlaceholder: "e.g. John Doe",
+      namePlaceholder: "e.g. Alex Morgan",
       emailLabel: "Email Address",
-      emailPlaceholder: "john@example.com",
+      emailPlaceholder: "alex@company.com",
       subjectLabel: "Subject",
-      subjectPlaceholder: "Project inquiry or consultation",
-      messageLabel: "Message",
-      messagePlaceholder: "Tell me about your project, timeline, and goals...",
+      subjectPlaceholder: "e.g. Frontend contract / new web app build",
+      messageLabel: "Message or Project Brief",
+      messagePlaceholder: "Briefly outline your goals, timeline, and any specific requirements...",
       submitButton: "Send Message",
       submitting: "Sending...",
-      successMessage: "Thank you! Your message has been sent successfully.",
-      errorMessage: "Failed to send message. Please try again or email directly.",
+      successMessage: "Message sent! I'll be in touch with you shortly.",
+      errorMessage: "Failed to send message. Please reach out via direct email.",
     },
     footer: {
       rights: "All rights reserved.",
-      builtWith: "Built with Next.js, Tailwind CSS, & Framer Motion.",
+      builtWith: "Designed and built with Next.js, TypeScript, Tailwind CSS, & Framer Motion.",
     },
   },
 };
-

@@ -14,7 +14,15 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 ## 1. Project Overview
 
-Personal portfolio website for a **Freelancer / General** professional. The site is **bilingual** (Indonesian + English) with a **minimalist & clean (Apple-style)** aesthetic and **smooth Framer Motion animations**.
+Personal portfolio website for a **Freelancer / General Software Engineer**. The site is **bilingual** (Indonesian + English) with a **craft-driven, developer-centric aesthetic** (blending the IDE atmosphere of `tamalsen.dev` with Apple/Linear minimalist precision), **interactive visual elements**, and **smooth Framer Motion animations**.
+
+### Anti-AI-Slop & Craft Principles
+- **No Generic AI Jargon**: Avoid robotic corporate phrases (e.g. "mewujudkan visi digital sinergis", "delivering bespoke synergy"). Write authentic, clear, and direct developer copy.
+- **Developer & IDE Atmosphere (tamalsen.dev inspired)**: Subtle terminal prompt kickers (`~/developer $ whoami`), branch indicators (`git:main*`), line-numbered code tabs, status bars, and monospace accents.
+- **Rich Visual Craft (Apple / Linear-style)**: Avoid empty grey placeholder boxes or cheap text placeholders (like giant "DEV" watermarks). Use realistic browser frames with traffic-light dots, interactive bento layouts, live code previews, and micro-interactions.
+- **Alternating Project Showcases**: Top featured projects use a high-impact horizontal layout (interactive browser mockup on one side, technical problem-solving case study on the other) followed by secondary compact cards.
+- **Single Source of Truth**: Centralize personal identity (Name, Role, Location, Links) in `lib/constants.ts` so changing details takes only one edit.
+- **Tangible Project Details**: Frame projects around real engineering problems solved (e.g. latency budgets, responsive layouts, data caching) rather than vague buzzwords.
 
 ### Tech Stack
 
@@ -25,18 +33,18 @@ Personal portfolio website for a **Freelancer / General** professional. The site
 | Styling | Tailwind CSS v4 |
 | Animation | Framer Motion |
 | Fonts | Geist Sans + Geist Mono (via `next/font/google`) |
+| Build Tool | Webpack bundling (`next build --webpack` for Windows stability) |
 | Deployment | Vercel (target) |
 
 ### Sections (ordered)
 
-1. **Hero / Landing** — Full-viewport intro with name, tagline, CTA
-2. **About Me** — Brief bio, photo, personal summary
-3. **Skills / Tech Stack** — Visual skill cards/icons grouped by category
-4. **Projects / Works** — Filterable project gallery with detail pages
-5. **Experience / Timeline** — Chronological career/freelance timeline
-6. **Blog / Articles** — MDX-based blog with list + detail views
-7. **Testimonials** — Client/colleague quotes carousel
-8. **Contact** — Contact form with validation
+1. **Hero / Landing** — High-impact intro with live availability, interactive craft preview widget, and dual CTAs
+2. **About Me (Bento Grid)** — Multi-card bento with bio, live timezone/location, tech philosophy, and quick stats
+3. **Skills / Tech Stack** — Categorized cards with visual proficiency indicators and daily-driver tools
+4. **Projects / Works** — Realistic browser/window frames with tags, key metrics, and direct links
+5. **Experience / Timeline** — Editorial timeline with company badges and tangible impact bullets
+6. **Testimonials** — Authentic client & collaborator feedback cards
+7. **Contact** — Dual-column layout: direct channels & response time on left, clean interactive form on right
 
 ---
 
